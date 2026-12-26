@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "dem 2027"
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -665,7 +665,7 @@
         "uuid": "ae86f1ad-ea66-453a-85e4-35db7f00e37a"
       }
     ],
-    "used_designators": "#PWR1-2",
+    "used_designators": "#PWR1-5,C1,C_10u_1,C_470n_1,U1",
     "variants": []
   },
   "sheets": [
